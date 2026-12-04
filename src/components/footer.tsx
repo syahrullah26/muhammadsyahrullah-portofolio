@@ -10,34 +10,41 @@ export const Footer = () => {
   const content =
     language === "en"
       ? {
+          title: "Let's Work Together.",
           Description:
-            "I'm always open to discussing new projects or just saying hi.",
+            "I'm always open to discussing new projects, technical opportunities, or exchanging ideas.",
+          sayHello: "Say Hello",
         }
       : {
+          title: "Mari Bekerja Sama.",
           Description:
-            "Saya selalu terbuka untuk diskusi Project baru maupun bersapa ria.",
+            "Saya selalu terbuka untuk mendiskusikan proyek baru, peluang teknis, maupun bertukar ide.",
+          sayHello: "Kirim Pesan",
         };
 
   return (
-    <footer id="contact" className="relative py-24 px-6 overflow-hidden">
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-px bg-gradient-to-r from-transparent via-emerald-500/50 to-transparent"></div>
+    <footer id="contact" className="relative py-24 px-6 bg-[#4B3621] text-[#FFFDD0] overflow-hidden">
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-px bg-[#FFFDD029]"></div>
 
       <div data-aos="fade-up" className="max-w-4xl mx-auto text-center">
-        <h2 className="text-4xl md:text-5xl font-extrabold mb-6 bg-gradient-to-b from-white to-slate-500 bg-clip-text text-transparent">
-          Let's Work Together.
+        <span className="font-mono text-xs uppercase tracking-[0.64px] text-[#FFFDD0B3] block mb-3">
+          / 06. Contact
+        </span>
+        <h2 className="text-4xl md:text-5xl font-normal mb-6 text-[#FFFDD0]">
+          {content.title}
         </h2>
 
-        <p className="text-slate-400 text-lg mb-10 max-w-lg mx-auto">
+        <p className="text-[#FFFDD0B3] text-lg font-light mb-10 max-w-lg mx-auto leading-relaxed">
           {content.Description}
         </p>
 
         <div className="flex justify-center mb-12">
           <a
             href="mailto:muhammadsyahrullah26@gmail.com"
-            className="group relative inline-flex items-center gap-2 px-8 py-4 bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 rounded-full font-semibold transition-all hover:bg-emerald-500 hover:text-white hover:shadow-[0_0_30px_-5px_rgba(16,185,129,0.5)]"
+            className="group inline-flex items-center gap-2 px-8 py-4 bg-[#FFFDD0] text-[#4B3621] rounded-lg font-medium transition-all hover:bg-[#F7F3D8] shadow-sm"
           >
-            <Icons.Mail className="w-5 h-5" />
-            <span>Say Hello</span>
+            <Icons.Mail className="w-5 h-5 text-[#4C9A2A]" />
+            <span>{content.sayHello}</span>
             <Icons.ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
           </a>
         </div>
@@ -105,15 +112,15 @@ export const Footer = () => {
               href={social.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="p-3 rounded-xl bg-slate-900 border border-slate-800 text-slate-400 hover:text-emerald-400 hover:border-emerald-400/50 transition-all duration-300 hover:-translate-y-1"
+              className="p-3 rounded-xl bg-[#3A2919] border border-[#FFFDD01A] text-[#FFFDD0] hover:text-[#4C9A2A] hover:border-[#4C9A2A] transition-all duration-200"
               aria-label={social.label}
             >
-              <social.Icon className="w-6 h-6" />
+              <social.Icon className="w-5 h-5" />
             </a>
           ))}
         </div>
 
-        <div className="pt-8 border-t border-slate-800/50 flex flex-col md:flex-row justify-center items-center gap-4 text-slate-500 text-sm">
+        <div className="pt-8 border-t border-[#FFFDD029] flex flex-col md:flex-row justify-center items-center gap-4 text-[#FFFDD0B3] text-xs font-mono">
           <p>
             © {new Date().getFullYear()} — Muhammad Syahrullah. All rights
             reserved.

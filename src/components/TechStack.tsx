@@ -1,8 +1,21 @@
 "use client";
 
 import React from "react";
+import { useLanguage } from "@/context/LanguageContext";
 
 export const TechStack = () => {
+  const { language } = useLanguage();
+  const content =
+    language === "en"
+      ? {
+          title: "Capabilities",
+          subtitle: "Technologies & Tooling",
+        }
+      : {
+          title: "Kapabilitas",
+          subtitle: "Teknologi & Alat Bantu",
+        };
+
   const skills = [
     { id: "html", name: "HTML5" },
     { id: "css", name: "CSS3" },
@@ -21,31 +34,34 @@ export const TechStack = () => {
   ];
 
   return (
-    <section className="py-24 px-6 max-w-5xl mx-auto">
-      <div data-aos="fade-up">
-        <h3 className="text-xl font-semibold mb-8 text-slate-300 flex items-center gap-2">
-          <span className="w-8 h-px bg-emerald-500"></span>
-          Tech Stack
-        </h3>
+    <section id="stack" className="py-24 px-6 max-w-5xl mx-auto">
+      <div className="mb-12" data-aos="fade-up">
+        <span className="font-mono text-xs uppercase tracking-[0.64px] text-[#4B3621B3] block mb-2">
+          / 04. {content.title}
+        </span>
+        <h2 className="text-4xl font-normal tracking-tight text-[#4B3621]">
+          {content.subtitle}
+        </h2>
+        <div className="h-px w-16 bg-[#4B362129] mt-4"></div>
       </div>
-      <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-7 gap-6 p-8 bg-slate-900 rounded-3xl border border-emerald-500/30">
+
+      <div
+        data-aos="fade-up"
+        className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-7 gap-4 p-8 bg-[#FFFDD0] rounded-3xl border border-[#4B362129]"
+      >
         {skills.map((skill, index) => (
           <div
             key={skill.id}
             data-aos="fade-up"
-            data-aos-delay={index * 100}
-            className="flex flex-col items-center group transition-transform duration-300 hover:-translate-y-2"
+            data-aos-delay={index * 50}
+            className="flex flex-col items-center justify-center p-4 rounded-2xl bg-[#F7F3D8] border border-[#4B36211A] group hover:border-[#4C9A2A] transition-all duration-200"
           >
-            <div className="relative">
-              <img
-                src={`https://skillicons.dev/icons?i=${skill.id}`}
-                alt={skill.name}
-                className="w-12 h-12 md:w-16 md:h-16 drop-shadow-lg"
-              />
-              <div className="absolute inset-0 bg-emerald-500/20 blur-xl rounded-full opacity-0 group-hover:opacity-100 transition-opacity"></div>
-            </div>
-
-            <span className="mt-3 text-xs md:text-sm font-medium text-slate-400 group-hover:text-emerald-400 transition-colors uppercase tracking-wider">
+            <img
+              src={`https://skillicons.dev/icons?i=${skill.id}`}
+              alt={skill.name}
+              className="w-10 h-10 mb-2 transition-transform duration-200 group-hover:scale-110"
+            />
+            <span className="font-mono text-xs text-[#4B3621] uppercase tracking-wider font-medium">
               {skill.name}
             </span>
           </div>

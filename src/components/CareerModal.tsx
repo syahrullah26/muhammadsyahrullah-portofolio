@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useMemo } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { AnimatePresence } from "framer-motion";
 import { X, Briefcase, Calendar, MapPin, CheckCircle2 } from "lucide-react";
 
 interface CareerModalProps {
@@ -21,13 +21,13 @@ const CareerModal = ({ isOpen, onClose }: CareerModalProps) => {
     if (months >= 12) {
       const y = Math.floor(months / 12);
       const m = months % 12;
-      return `${y} thn ${m > 0 ? `${m} bln` : ""}`;
+      return `${y} yr ${m > 0 ? `${m} mo` : ""}`;
     }
-    return `${months} bln`;
+    return `${months} mo`;
   }, []);
 
   const responsibilities = [
-    "Full-Stack Engineering: Architect and develop dynamic web features using Vue.js, Nuxt.js, React Native, NextJs, and NestJS.",
+    "Full-Stack Engineering: Architect and develop dynamic web features using Vue.js, Nuxt.js, React Native, Next.js, and Laravel.",
     "System Maintenance & Stability: Ensure 24/7 website availability by performing regular system audits and security patches.",
     "Database Architecture: Optimize and manage MySQL databases, ensuring data integrity and efficient query execution.",
     "UI/UX Optimization: Continuous refinement of web interfaces to ensure mobile responsiveness and cross-browser compatibility.",
@@ -38,24 +38,16 @@ const CareerModal = ({ isOpen, onClose }: CareerModalProps) => {
     <AnimatePresence>
       {isOpen && (
         <>
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
+          <div
             onClick={onClose}
-            className="fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-[99]"
+            className="fixed inset-0 bg-[#4B3621]/60 backdrop-blur-sm z-[99]"
           />
-          <motion.div
-            initial={{ opacity: 0, scale: 0.9, y: 20 }}
-            animate={{ opacity: 1, scale: 1, y: 0 }}
-            exit={{ opacity: 0, scale: 0.9, y: 20 }}
-            className="fixed left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[90%] max-w-2xl bg-slate-900 border border-emerald-500/20 rounded-2xl p-6 md:p-8 z-[100] shadow-2xl shadow-emerald-500/10 max-h-[90vh] overflow-y-auto custom-scrollbar"
-          >
+          <div className="fixed left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[90%] max-w-2xl bg-[#FFFDD0] border border-[#4B362129] rounded-3xl p-6 md:p-8 z-[100] shadow-2xl max-h-[90vh] overflow-y-auto">
             <button
               onClick={onClose}
-              className="absolute right-4 top-4 text-slate-400 hover:text-emerald-400 transition-colors z-10"
+              className="absolute right-6 top-6 text-[#4B3621B3] hover:text-[#4B3621] transition-colors z-10"
             >
-              <X size={24} />
+              <X size={20} />
             </button>
 
             <div className="flex flex-col sm:flex-row items-start gap-6 mb-8">
@@ -63,68 +55,69 @@ const CareerModal = ({ isOpen, onClose }: CareerModalProps) => {
                 <img
                   src="/du-universal.png"
                   alt="Dewa United"
-                  className="w-full h-full object-contain rounded-xl bg-white/5 p-2 border border-white/10"
+                  className="w-full h-full object-contain rounded-2xl bg-[#F7F3D8] p-2 border border-[#4B36211A]"
                 />
               </div>
               <div className="pt-1">
-                <h2 className="text-2xl font-bold text-white leading-tight">
+                <span className="font-mono text-xs text-[#4C9A2A] uppercase tracking-wider font-bold">
+                  Dewa United
+                </span>
+                <h2 className="text-2xl font-normal text-[#4B3621] leading-tight mt-1">
                   IT Web Developer
                 </h2>
-                <p className="text-emerald-400 font-medium text-lg">
-                  Dewa United · Kontrak
+                <p className="text-[#4B3621B3] font-mono text-sm mt-0.5">
+                  Full-time / Contract
                 </p>
               </div>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8 bg-white/5 p-4 rounded-xl border border-white/5">
-              <div className="flex items-center gap-3 text-slate-300 text-sm">
-                <div className="p-2 bg-emerald-500/10 rounded-lg">
-                  <Calendar size={18} className="text-emerald-400" />
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8 bg-[#F7F3D8] p-4 rounded-2xl border border-[#4B36211A]">
+              <div className="flex items-center gap-3 text-[#4B3621] text-sm font-mono">
+                <div className="p-2 bg-[#FFFDD0] rounded-lg border border-[#4B36211A]">
+                  <Calendar size={16} className="text-[#4C9A2A]" />
                 </div>
-                <span>Des 2025 - Saat ini ({durationText})</span>
+                <span>Dec 2025 - Present ({durationText})</span>
               </div>
-              <div className="flex items-center gap-3 text-slate-300 text-sm">
-                <div className="p-2 bg-emerald-500/10 rounded-lg">
-                  <MapPin size={18} className="text-emerald-400" />
+              <div className="flex items-center gap-3 text-[#4B3621] text-sm font-mono">
+                <div className="p-2 bg-[#FFFDD0] rounded-lg border border-[#4B36211A]">
+                  <MapPin size={16} className="text-[#4C9A2A]" />
                 </div>
-                <span>Tangerang Selatan, Banten</span>
+                <span>South Tangerang, Banten</span>
               </div>
             </div>
 
             <div className="space-y-4">
-              <h3 className="text-white font-semibold text-lg flex items-center gap-2 border-b border-emerald-500/10 pb-2">
-                <Briefcase size={20} className="text-emerald-400" />
+              <h3 className="text-[#4B3621] font-medium text-lg flex items-center gap-2 border-b border-[#4B36211A] pb-3">
+                <Briefcase size={18} className="text-[#4C9A2A]" />
                 Core Responsibilities
               </h3>
-              <div className="space-y-4">
+              <div className="space-y-3">
                 {responsibilities.map((item, index) => (
-                  <motion.div
+                  <div
                     key={index}
-                    initial={{ opacity: 0, x: -10 }}
-                    animate={{ opacity: 1, x: 0 }}
-                    transition={{ delay: index * 0.1 }}
                     className="flex gap-3 items-start"
                   >
                     <CheckCircle2
-                      className="text-emerald-500 mt-1 flex-shrink-0"
-                      size={18}
+                      className="text-[#4C9A2A] mt-1 flex-shrink-0"
+                      size={16}
                     />
-                    <p className="text-slate-300 text-sm leading-relaxed">
+                    <p className="text-[#4B3621B3] text-sm leading-relaxed">
                       {item}
                     </p>
-                  </motion.div>
+                  </div>
                 ))}
               </div>
             </div>
-            <div className="mt-8 pt-6 border-t border-emerald-500/10 flex justify-end">
+
+            <div className="mt-8 pt-6 border-t border-[#4B36211A] flex justify-end">
               <button
                 onClick={onClose}
-                className="px-8 py-3 bg-emerald-500 text-slate-900 font-bold rounded-xl hover:bg-emerald-400 hover:scale-105 active:scale-95 transition-all text-sm shadow-lg shadow-emerald-500/20"
+                className="px-6 py-2.5 bg-[#4B3621] text-[#FFFDD0] font-medium rounded-lg hover:bg-[#3A2919] transition-all text-sm cursor-pointer"
               >
-                Close Details
+                Close
               </button>
             </div>
-          </motion.div>
+          </div>
         </>
       )}
     </AnimatePresence>
