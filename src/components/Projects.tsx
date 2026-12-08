@@ -137,7 +137,7 @@ export const Projects = () => {
 
         {/* Category Filters */}
         <div
-          className="flex flex-wrap gap-2"
+          className="flex flex-wrap items-center gap-2 p-1.5 bg-[#FFFDD0] border border-[#4B362129] rounded-2xl shadow-sm"
           data-aos="fade-up"
           data-aos-delay="100"
         >
@@ -151,6 +151,16 @@ export const Projects = () => {
                     ? content.frontend
                     : content.mobile;
             const isActive = filter === cat;
+            const count =
+              cat === "All"
+                ? rawProjects.length
+                : rawProjects.filter(
+                    (p) =>
+                      p.category === cat ||
+                      (cat === "Full-Stack" &&
+                        (!p.category || p.category === "Full-Stack")),
+                  ).length;
+
             return (
               <button
                 key={cat}
@@ -158,13 +168,22 @@ export const Projects = () => {
                   setFilter(cat);
                   setCurrentIndex(0);
                 }}
-                className={`font-mono text-xs px-4 py-2 rounded-xl transition-all duration-300 border ${
+                className={`font-mono text-xs px-4 py-2.5 rounded-xl transition-all duration-300 flex items-center gap-2 ${
                   isActive
-                    ? "bg-[#4B3621] text-[#FFFDD0] border-[#4B3621] shadow-md"
-                    : "bg-[#FFFDD0] text-[#4B3621] border-[#4B362129] hover:border-[#4C9A2A]"
+                    ? "bg-[#4B3621] text-[#FFFDD0] shadow-md font-medium scale-[1.02]"
+                    : "text-[#4B3621BB] hover:text-[#4B3621] hover:bg-[#F7F3D8]"
                 }`}
               >
-                {labelKey}
+                <span>{labelKey}</span>
+                <span
+                  className={`px-1.5 py-0.5 rounded-md text-[10px] ${
+                    isActive
+                      ? "bg-[#FFFDD0]/20 text-[#FFFDD0]"
+                      : "bg-[#4B362111] text-[#4B362188]"
+                  }`}
+                >
+                  {count}
+                </span>
               </button>
             );
           })}
@@ -300,25 +319,7 @@ export const Projects = () => {
                   </div>
                 )}
 
-                {/* Impact Metrics Badges */}
-                {currentProject.metrics &&
-                  currentProject.metrics.length > 0 && (
-                    <div className="grid grid-cols-3 gap-2 mb-4">
-                      {currentProject.metrics.map((m, idx) => (
-                        <div
-                          key={idx}
-                          className="bg-[#F7F3D8] p-2.5 rounded-xl border border-[#4B36211A] text-center"
-                        >
-                          <div className="text-sm font-bold text-[#4C9A2A]">
-                            {m.value}
-                          </div>
-                          <div className="text-[10px] font-mono text-[#4B362188] uppercase truncate">
-                            {m.label}
-                          </div>
-                        </div>
-                      ))}
-                    </div>
-                  )}
+
               </div>
 
               {/* Tech Stack Pills */}

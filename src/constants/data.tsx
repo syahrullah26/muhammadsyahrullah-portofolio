@@ -7,7 +7,6 @@ export interface Project {
   longDescription?: string;
   role?: string;
   duration?: string;
-  metrics?: { label: string; value: string }[];
   tech: string[];
   image: string;
   link: string;
@@ -29,13 +28,8 @@ export const ProjectsData = {
         "Complete e-commerce UI/UX redesign & performance overhaul for official merchandise store.",
       longDescription:
         "Led the end-to-end frontend transformation of the Dewa United official merchandise store, upgrading the user experience with lightning-fast page transitions, responsive layouts, and seamless checkout flows integrated with Laravel backend services.",
-      role: "Lead Full-Stack Developer",
+      role: " Full-Stack Developer",
       duration: "3 Months",
-      metrics: [
-        { label: "Performance Score", value: "95+" },
-        { label: "Conversion Lift", value: "+34%" },
-        { label: "Load Time", value: "<1.2s" },
-      ],
       tech: ["Nuxt.js", "Tailwind CSS", "Laravel", "Pinia"],
       image: "projects/du-store-redesign.png",
       link: "https://dewaunitedstore.vercel.app/",
@@ -51,11 +45,6 @@ export const ProjectsData = {
         "Engineered a robust internal management dashboard designed for tracking multi-department software deliverables, resource bandwidth, and real-time sprint progress with role-based access control.",
       role: " Full-Stack Developer",
       duration: "2 Months",
-      metrics: [
-        { label: "Efficiency Gain", value: "+45%" },
-        { label: "Active Sprints", value: "12+" },
-        { label: "Uptime", value: "99.9%" },
-      ],
       tech: ["Vue.js", "TypeScript", "Laravel", "Tailwind CSS"],
       image: "projects/pms-dashboard.png",
       link: "https://github.com/syahrullah26/project-management-system",
@@ -71,11 +60,6 @@ export const ProjectsData = {
         "Developed an internal enterprise web application streamlining employee overtime requests, managerial approvals, and automated monthly payroll calculation logs for Dewa United organization.",
       role: "Full-Stack Engineer",
       duration: "1.5 Months",
-      metrics: [
-        { label: "Processing Speed", value: "3x Faster" },
-        { label: "Monthly Users", value: "150+" },
-        { label: "Error Reduction", value: "99%" },
-      ],
       tech: ["Nuxt.js", "MySQL", "Laravel", "REST API"],
       image: "projects/du-overtime.png",
       link: "https://github.com/syahrullah26/du-overtime",
@@ -89,13 +73,8 @@ export const ProjectsData = {
         "Comprehensive sales, inventory, and ledger accounting system for PT. Gangsar Purnama Mandiri.",
       longDescription:
         "Built a high-precision cloud financial ledger and sales tracking system with real-time financial reporting, automated invoicing, and secure PostgreSQL database synchronization via Supabase.",
-      role: "Lead Software Engineer",
+      role: " Software Engineer",
       duration: "3 Months",
-      metrics: [
-        { label: "Daily Transactions", value: "500+" },
-        { label: "Data Accuracy", value: "100%" },
-        { label: "Time Saved", value: "15h/wk" },
-      ],
       tech: ["Next.js", "PostgreSQL", "Supabase", "TypeScript"],
       image: "projects/mygpm.png",
       link: "https://mygpm.vercel.app/",
@@ -111,11 +90,6 @@ export const ProjectsData = {
         "Developed a cross-platform mobile inventory management application leveraging device camera for instant barcode scanning, offline-first local caching, and instant cloud stock synchronization.",
       role: "Mobile & Backend Developer",
       duration: "2 Months",
-      metrics: [
-        { label: "Scan Speed", value: "<0.5s" },
-        { label: "Accuracy Rate", value: "99.8%" },
-        { label: "Platform", value: "iOS & Android" },
-      ],
       tech: ["Flutter", "Laravel", "MySQL", "Dart"],
       image: "projects/scanstock.png",
       link: "https://github.com/syahrullah26/ScanStock",
@@ -131,11 +105,6 @@ export const ProjectsData = {
         "Created a dedicated health and nutrition portal enabling sports nutritionists to design customized meal plans, track daily caloric intake, and monitor physical biometric changes for professional athletes.",
       role: "Full-Stack Developer",
       duration: "2.5 Months",
-      metrics: [
-        { label: "Athletes Monitored", value: "80+" },
-        { label: "Custom Plans", value: "300+" },
-        { label: "Compliance Rate", value: "92%" },
-      ],
       tech: ["Next.js", "Laravel", "MySQL", "Tailwind CSS"],
       image: "projects/du-nutrition.png",
       link: "https://nutrition.dewaunited.com/",
@@ -149,13 +118,8 @@ export const ProjectsData = {
         "Digital membership card web app with tier progression, rewards, and QR check-ins.",
       longDescription:
         "Designed and developed a progressive web application for store patrons to track loyalty points, redeem exclusive merchandise rewards, and display verified digital membership cards.",
-      role: "Frontend & Web3/Auth Engineer",
+      role: "Frontend ",
       duration: "1 Month",
-      metrics: [
-        { label: "Active Members", value: "2,500+" },
-        { label: "Rewards Claimed", value: "850+" },
-        { label: "Retention Rate", value: "+40%" },
-      ],
       tech: ["Next.js", "Shadcn UI", "Supabase", "PostgreSQL"],
       image: "projects/loyalty-card.png",
       link: "https://loyalty-dewaunited.vercel.app/",
@@ -171,13 +135,8 @@ export const ProjectsData = {
         "Redesign UI/UX e-commerce lengkap & optimalisasi performa untuk toko merchandise resmi.",
       longDescription:
         "Memimpin transformasi frontend end-to-end untuk toko merchandise resmi Dewa United, meningkatkan pengalaman pengguna dengan transisi halaman secepat kilat, tata letak responsif, dan alur checkout yang mulus terintegrasi dengan backend Laravel.",
-      role: "Lead Full-Stack Developer",
+      role: " Full-Stack Developer",
       duration: "3 Bulan",
-      metrics: [
-        { label: "Skor Performa", value: "95+" },
-        { label: "Kenaikan Konversi", value: "+34%" },
-        { label: "Waktu Muat", value: "<1.2dtk" },
-      ],
       tech: ["Nuxt.js", "Tailwind CSS", "Laravel", "Pinia"],
       image: "projects/du-store-redesign.png",
       link: "https://dewaunitedstore.vercel.app/",
@@ -193,11 +152,6 @@ export const ProjectsData = {
         "Mengembangkan dashboard manajemen internal yang tangguh untuk melacak deliverable software lintas departemen, kapasitas sumber daya, dan progress sprint secara real-time dengan kontrol akses berbasis peran.",
       role: "Full-Stack Developer",
       duration: "2 Bulan",
-      metrics: [
-        { label: "Peningkatan Efisiensi", value: "+45%" },
-        { label: "Sprint Aktif", value: "12+" },
-        { label: "Uptime", value: "99.9%" },
-      ],
       tech: ["Vue.js", "TypeScript", "Laravel", "Tailwind CSS"],
       image: "projects/pms-dashboard.png",
       link: "https://github.com/syahrullah26/project-management-system",
@@ -213,11 +167,6 @@ export const ProjectsData = {
         "Mengembangkan aplikasi web internal enterprise yang menyederhanakan pengajuan lembur karyawan, persetujuan manajerial, dan pencatatan kalkulasi gaji bulanan otomatis untuk organisasi Dewa United.",
       role: "Full-Stack Engineer",
       duration: "1.5 Bulan",
-      metrics: [
-        { label: "Kecepatan Proses", value: "3x Lebih Cepat" },
-        { label: "Pengguna Bulanan", value: "150+" },
-        { label: "Pengurangan Error", value: "99%" },
-      ],
       tech: ["Nuxt.js", "MySQL", "Laravel", "REST API"],
       image: "projects/du-overtime.png",
       link: "https://github.com/syahrullah26/du-overtime",
@@ -231,13 +180,8 @@ export const ProjectsData = {
         "Sistem akuntansi buku besar, penjualan, dan inventaris komprehensif untuk PT. Gangsar Purnama Mandiri.",
       longDescription:
         "Membangun sistem buku besar keuangan cloud dan pelacakan penjualan berpresisi tinggi dengan laporan keuangan real-time, pembuatan faktur otomatis, dan sinkronisasi database PostgreSQL yang aman via Supabase.",
-      role: "Lead Software Engineer",
+      role: " Software Engineer",
       duration: "3 Bulan",
-      metrics: [
-        { label: "Transaksi Harian", value: "500+" },
-        { label: "Akurasi Data", value: "100%" },
-        { label: "Waktu Dihemat", value: "15 jam/minggu" },
-      ],
       tech: ["Next.js", "PostgreSQL", "Supabase", "TypeScript"],
       image: "projects/mygpm.png",
       link: "https://mygpm.vercel.app/",
@@ -253,11 +197,6 @@ export const ProjectsData = {
         "Mengembangkan aplikasi manajemen inventaris mobile lintas platform yang memanfaatkan kamera perangkat untuk pemindaian barcode instan, caching lokal offline-first, dan sinkronisasi stok cloud instan.",
       role: "Mobile & Backend Developer",
       duration: "2 Bulan",
-      metrics: [
-        { label: "Kecepatan Scan", value: "<0.5dtk" },
-        { label: "Tingkat Akurasi", value: "99.8%" },
-        { label: "Platform", value: "iOS & Android" },
-      ],
       tech: ["Flutter", "Laravel", "MySQL", "Dart"],
       image: "projects/scanstock.png",
       link: "https://github.com/syahrullah26/ScanStock",
@@ -273,11 +212,6 @@ export const ProjectsData = {
         "Membuat portal kesehatan dan nutrisi khusus yang memungkinkan ahli gizi olahraga merancang rencana makan yang disesuaikan, melacak asupan kalori harian, dan memantau perubahan biometrik fisik atlet profesional.",
       role: "Full-Stack Developer",
       duration: "2.5 Bulan",
-      metrics: [
-        { label: "Atlet Dipantau", value: "80+" },
-        { label: "Rencana Kustom", value: "300+" },
-        { label: "Tingkat Kepatuhan", value: "92%" },
-      ],
       tech: ["Next.js", "Laravel", "MySQL", "Tailwind CSS"],
       image: "projects/du-nutrition.png",
       link: "https://nutrition.dewaunited.com/",
@@ -291,13 +225,8 @@ export const ProjectsData = {
         "Web app kartu member digital dengan progres tier, reward, dan check-in QR.",
       longDescription:
         "Merancang dan mengembangkan aplikasi web progresif bagi pelanggan toko untuk melacak poin loyalitas, menukar reward merchandise eksklusif, dan menampilkan kartu member digital terverifikasi.",
-      role: "Frontend & Web3/Auth Engineer",
+      role: "Frontend ",
       duration: "1 Bulan",
-      metrics: [
-        { label: "Member Aktif", value: "2,500+" },
-        { label: "Reward Diklaim", value: "850+" },
-        { label: "Tingkat Retensi", value: "+40%" },
-      ],
       tech: ["Next.js", "Shadcn UI", "Supabase", "PostgreSQL"],
       image: "projects/loyalty-card.png",
       link: "https://loyalty-dewaunited.vercel.app/",
